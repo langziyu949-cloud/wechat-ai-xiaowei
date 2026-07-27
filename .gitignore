@@ -1,0 +1,8 @@
+node_modules
+dist
+outputs
+work
+*.local
+*.tsbuildinfo
+.DS_Store
+public/og.jpg
